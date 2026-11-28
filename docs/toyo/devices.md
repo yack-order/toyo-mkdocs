@@ -23,6 +23,11 @@ https://birde.co/
 NFC card-based audio player designed for children. Cards link to audio content (music, stories, podcasts, personal recordings, etc) that the player device will download and play. 
 
 
+## Jules
+[Jules Stories](https://jules-stories.com/products/jules)
+Screen-free, voice-interactive storyteller that uses AI to create personalised stories and learning games with children. A parent app manages story themes, learning goals and time limits, with multilingual support rolling out gradually.
+
+
 # DIY Platforms
 Love the idea of the ecosystem device but feel like you could make it yourself, or want more control over how it works? Check out these projects that are designed for you to build it yourself.
 
