@@ -8,3 +8,4 @@
 
 [Pixel It](https://giventofly.github.io/pixelit/) - Pixel It allows you to take an image and convert into pixel art. You can define the "pixel" size, create a pixel image using a color palette and also convert to a pixel grayscale image.
 
+[Pixelate Image](https://spritesheet.dev/pixelate-image) - Another free tool that turns a picture into pixel art in your browser. For a Yoto icon, start with a square picture, set "Pixels across" to 16 and choose "1 pixel each" as the download size. You get a 16×16 PNG.
